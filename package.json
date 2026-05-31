@@ -1,0 +1,22 @@
+{
+  "name": "geoagentic-mcp",
+  "version": "1.0.0",
+  "description": "Remote MCP server for querying Slovenian cadastral and geospatial data via GeoAgentic.",
+  "license": "Proprietary",
+  "homepage": "https://geoagentic.app",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "geospatial",
+    "slovenia",
+    "cadastre",
+    "gis",
+    "ai-agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/roverbird/geoagentic.app.git"
+  },
+  "author": "GeoAgentic",
+  "private": true
+}
