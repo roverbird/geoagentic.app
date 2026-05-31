@@ -1,0 +1,2 @@
+# geoagentic.app
+Agentic GIS 
